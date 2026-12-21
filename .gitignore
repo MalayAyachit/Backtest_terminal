@@ -1,0 +1,13 @@
+# licensed market data and anything built from it: never publish
+data/
+out/
+*.csv
+*.parquet
+*.npz
+
+# this PC only
+local_paths.json
+.claude/
+__pycache__/
+*.pyc
+.venv/
